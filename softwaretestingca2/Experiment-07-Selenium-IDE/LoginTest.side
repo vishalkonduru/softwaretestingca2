@@ -1,0 +1,20 @@
+{
+  "id": "login-test-project",
+  "version": "2.0",
+  "name": "LoginTest",
+  "url": "https://practicetestautomation.com",
+  "tests": [{
+    "id": "login-test-case",
+    "name": "LoginTest",
+    "commands": [
+      {"id":"cmd-open","comment":"","command":"open","target":"/practice-test-login/","value":""},
+      {"id":"cmd-user","comment":"","command":"type","target":"id=username","value":"student"},
+      {"id":"cmd-pass","comment":"","command":"type","target":"id=password","value":"Password123"},
+      {"id":"cmd-click","comment":"","command":"click","target":"css=button[type='submit']","value":""},
+      {"id":"cmd-assert","comment":"","command":"assertText","target":"css=h1","value":"Logged In Successfully"}
+    ]
+  }],
+  "suites": [{"id":"default-suite","name":"Default Suite","persistSession":false,"parallel":false,"timeout":300,"tests":["login-test-case"]}],
+  "urls": ["https://practicetestautomation.com"],
+  "plugins": []
+}
