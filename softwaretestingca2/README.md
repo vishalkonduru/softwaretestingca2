@@ -1,16 +1,22 @@
-# Software Testing Lab Experiments 9–14
+# Software Testing Lab Experiments 1–14
 
-This repository contains source files, setup instructions, commands, and execution steps for Experiments 9 through 14.
+This repository contains lab notes, source code, setup instructions, PowerShell commands, and execution steps.
 
 | Experiment | Topic | Folder |
 |---|---|---|
-| 9 | Cross-browser automation using Selenium WebDriver | `Experiment-09-Selenium` |
-| 10 | Selenium integration with JUnit | `Experiment-10-JUnit` |
-| 11 | Bug reporting and tracking with Bugzilla or MantisBT | `Experiment-11-Bug-Tracking` |
-| 12 | Test case execution and defect tracking | `Experiment-12-Test-Execution` |
-| 13 | Performance testing using Apache JMeter | `Experiment-13-JMeter` |
-| 14 | Test plans, test suites, and test summary reports | `Experiment-14-Test-Documentation` |
+| 1 | Introduction to testing, SDLC/STLC, and test cases | Experiment-01-Introduction |
+| 2 | Functional and non-functional test case design | Experiment-02-Manual-Testing |
+| 3 | Boundary Value Analysis and Equivalence Class Partitioning | Experiment-03-BVA-ECP |
+| 4 | Decision Table and State Transition Testing | Experiment-04-Decision-State |
+| 5 | Path Coverage and Control Flow Graphs | Experiment-05-Path-Coverage |
+| 6 | JUnit unit testing | Experiment-06-JUnit |
+| 7 | Selenium IDE login automation | Experiment-07-Selenium-IDE |
+| 8 | Selenium WebDriver login automation | Experiment-08-Selenium-WebDriver |
+| 9 | Selenium WebDriver / cross-browser lab | Experiment-09-Selenium |
+| 10 | Selenium integration with JUnit | Experiment-10-JUnit |
+| 11 | Bug reporting and tracking | Experiment-11-Bug-Tracking |
+| 12 | Test execution and defect reporting | Experiment-12-Test-Execution |
+| 13 | Performance testing using Apache JMeter | Experiment-13-JMeter |
+| 14 | Test plans, test suites, and test summary reports | Experiment-14-Test-Documentation |
 
-Read each experiment's README for prerequisites, setup, commands, execution steps, and expected results.
-
-**Lab-sheet note:** Experiment 9 is titled Selenium Grid, but its supplied program launches a local ChromeDriver. Experiment 10's sample code uses JUnit 4 annotations and assertions, despite the broader title mentioning JUnit/TestNG. The implementations document these differences.
+Open each experiment folder and follow its README. Commands are written for Windows PowerShell unless stated otherwise.
